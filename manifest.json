@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Auto Translate & Fill",
+  "version": "1.0",
+  "description": "Automatically translate and fill form fields with custom CSS selectors",
+  "permissions": ["activeTab", "storage", "scripting"],
+  "host_permissions": ["*://*/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon16.png",
+      "128": "icon16.png"
+    }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon16.png",
+    "128": "icon16.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
